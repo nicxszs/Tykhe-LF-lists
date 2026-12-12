@@ -336,7 +336,7 @@ Doctor Doom (Victor Von Doom) - Herald - 1
 ❌ - Galactus (Galan) -  
 ❌ - General Hager -  
 ❌ - Human Torch (Johnny Storm) -  
-❌ - Human Torch (Johnny Storm) - Flame On! -
+❌ - Human Torch (Johnny Storm) - Flame On! -  
 ❌ - Invisible Woman (Sue Storm) -  
 ❌ - Johnny Storm -  
 ❌ - Johnny Storm - Wedding -  
