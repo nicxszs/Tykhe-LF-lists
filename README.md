@@ -339,7 +339,7 @@ Wanda Maximoff - Now in Color - 2
 Wanda Maximoff - Pajamas - 1   
 Wanda Maximoff - So-Sokovian Dress - 2   
 Wanda Maximoff - Swing - 2   
-❌ - Wanda Maximoff - Wedding Dress   
+Wanda Maximoff - Wedding Dress - 1   
 
 ### FANTASTIC FOUR CINEMATIC
 
@@ -351,8 +351,8 @@ Doctor Doom (Victor Von Doom) - Herald - 1
 ❌ - Frankie Raye -  
 ❌ - Galactus (Galan) -  
 ❌ - General Hager -  
-❌ - Human Torch (Johnny Storm) -  
-❌ - Human Torch (Johnny Storm) - Flame On! -  
+❌ - Human Torch (Johnny Storm)  
+Human Torch (Johnny Storm) - Flame On! - 1    
 ❌ - Invisible Woman (Sue Storm) -  
 ❌ - Johnny Storm -  
 ❌ - Johnny Storm - Wedding -  
