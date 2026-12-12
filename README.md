@@ -102,7 +102,7 @@ Tony Stark - The Mechanic - 1
 Thor - Age of Ultron Pack - 1    
 Thor - Promo - 1  
 Scarlet Witch (Wanda Maximoff) - Heartless - 4,1   
-Scarlet Witch (Wanda Maximoff) - Battle of Sokovia - 3   
+Scarlet Witch (Wanda Maximoff) - Battle of Sokovia - 4  
 Scarlet Witch (Wanda Maximoff) - New Avenger - 3,1   
 Wanda Maximoff - Experimentation - 3  
 Wanda Maximoff - South Africa - 3,1   
@@ -323,7 +323,38 @@ Wanda Maximoff - Now in Color - 2
 Wanda Maximoff - Pajamas - 1   
 Wanda Maximoff - So-Sokovian Dress - 2   
 Wanda Maximoff - Swing - 2   
-❌ - Wanda Maximoff - Wedding Dress 
+❌ - Wanda Maximoff - Wedding Dress   
+
+### FANTASTIC FOUR CINEMATIC
+
+❌ - Alicia Masters -  
+❌ - Ben Grimm -  
+❌ - Doctor Doom (Victor Von Doom) -  
+Doctor Doom (Victor Von Doom) - Herald - 1    
+❌ - Doctor Doom (Victor Von Doom) - Thermal Shock -  
+❌ - Frankie Raye -  
+❌ - Galactus (Galan) -  
+❌ - General Hager -  
+❌ - Human Torch (Johnny Storm) -  
+❌ - Human Torch (Johnny Storm) - Flame On! -
+❌ - Invisible Woman (Sue Storm) -  
+❌ - Johnny Storm -  
+❌ - Johnny Storm - Wedding -  
+❌ - Leonard -  
+❌ - Mister Fantastic (Reed Richards) -  
+❌ - Mister Fantastic (Reed Richards) - Frozen -  
+❌ - Reed Richards -  
+❌ - Reed Richards - Wedding -  
+❌ - Silver Surfer (Norrin Radd) -  
+❌ - Silver Surfer (Norrin Radd) - Depowered -  
+❌ - Stan Lee - Wedding Guest -  
+❌ - Stan Lee - Willie Lumpkin -  
+❌ - Sue Storm -  
+❌ - Sue Storm - Wedding -  
+❌ - The Thing (Ben Grimm) -  
+The Thing (Ben Grimm) - Wedding - 2  
+❌ - The Thing (Johnny Storm) -  
+❌ - Victor Von Doom -  
 
 
 
