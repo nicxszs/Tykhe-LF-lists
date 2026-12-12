@@ -87,10 +87,10 @@ Thor - Young - 1
 ### PHASE 2
 
 Black Widow (Natasha Romanoff) - Beep Beep! - 3,1  
-Black Widow (Natasha Romanoff) - Lemurian Star - 3,1  
+Black Widow (Natasha Romanoff) - Lemurian Star - 3,2  
 Black Widow (Natasha Romanoff) - Promo - 3  
 Natasha Romanoff - Farm - 2,1  
-Natasha Romanoff - Highway Assault - 3  
+Natasha Romanoff - Highway Assault - 3,2   
 Natasha Romanoff - Party - 2  
 Natasha Romanoff - Red Room - 2,1  
 Natasha Romanoff - Triskelion Battle - 3,1  
