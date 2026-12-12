@@ -265,6 +265,22 @@ Thor - Promo - 2,1
 ❌ - Thor - Shadow Realm  
 ❌ - Thor - Workout  
 
+### PHASE 6 SUE
+
+❌ - Invisible Woman (Sue Storm) - Battle of New York -  
+❌ - Invisible Woman (Sue Storm) - Cartoon -  
+❌ - Invisible Woman (Sue Storm) - Dead -  
+❌ - Invisible Woman (Sue Storm) - Doomsday Pack -  
+❌ - Invisible Woman (Sue Storm) - Force Field -  
+❌ - Invisible Woman (Sue Storm) - Promo -  
+Invisible Woman (Sue Storm) - Spacesuit - 2  
+Invisible Woman (Sue Storm) - Time - 1  
+Sue Storm - 2   
+Sue Storm - & Franklin - 1     
+❌ - Sue Storm - First Flight -  
+Sue Storm - Time - 1   
+Sue Storm - Ultrasound - 1   
+
 ### LOKI TV
 
 ❌ - Loki -  
