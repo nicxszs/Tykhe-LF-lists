@@ -149,7 +149,7 @@ Black Widow (Natasha Romanoff) - Dead - 1
 Black Widow (Natasha Romanoff) - Endgame Pack - 2  
 Black Widow (Natasha Romanoff) - Far From Budapest - 2,1  
 Black Widow (Natasha Romanoff) - Infinity War Pack - 3,2  
-Black Widow (Natasha Romanoff) - Lost - 4  
+Black Widow (Natasha Romanoff) - Lost - 4
 Black Widow (Natasha Romanoff) - Quantum Suit - 3   
 Black Widow (Natasha Romanoff) - Spear - 2,1   
 Black Widow (Natasha Romanoff) - Time Heist - 4,2,1  
@@ -166,7 +166,8 @@ Iron Man (Tony Stark) - Titan - 3,2
 Iron Man (Tony Stark) - Civil War - 2  
 Tony Stark - Football - 2  
 Iron Man (Tony Stark) - Hug - 1   
-Iron Man (Tony Stark) - Lost - 1   
+Iron Man (Tony Stark) - Lost - 1  
+Loki - Odin's Goodbye - 2    
 Tony Stark - B.A.R.F. - 1  
 Tony Stark - Football - 3         
 Tony Stark - Webbed - 1  
@@ -206,7 +207,6 @@ Thor - Return to Earth - 1
 ❌ - Iron Man (Tony Stark) - Undead  
 ❌ - Loki - Death -  
 ❌ - Loki - Escape -  
-❌ - Loki - Odin's Goodbye -  
 ❌ - Loki - One Job -  
 ❌ - Loki - Promo -  
 ❌ - Loki - Return to Earth -  
