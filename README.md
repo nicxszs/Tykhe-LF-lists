@@ -274,19 +274,19 @@ Doomsday Pack
 ❌ Doctor Doom (Victor Von Doom) - Shroud     
 ❌ - Doctor Doom (Victor Von Doom) -
 Tapestry  
-❌ - Invisible Woman (Sue Storm) - Battle of New York -  
-❌ - Invisible Woman (Sue Storm) - Cartoon -  
+Invisible Woman (Sue Storm) - Battle of New York -  4,2  
+Invisible Woman (Sue Storm) - Cartoon - 1    
 ❌ - Invisible Woman (Sue Storm) - Dead -  
 ❌ - Invisible Woman (Sue Storm) - Doomsday Pack -  
 ❌ - Invisible Woman (Sue Storm) - Force Field -  
 ❌ - Invisible Woman (Sue Storm) - Promo -  
 Invisible Woman (Sue Storm) - Spacesuit - 2  
-Invisible Woman (Sue Storm) - Time - 1  
-Sue Storm - 2   
+Invisible Woman (Sue Storm) - Time - 3,2,1  
+Sue Storm - 4,2   
 Sue Storm - & Franklin - 1     
-❌ - Sue Storm - First Flight -  
+Sue Storm - First Flight - 1   
 Sue Storm - Time - 1   
-Sue Storm - Ultrasound - 1   
+Sue Storm - Ultrasound - 2,1   
 ❌ - Thor - Doomsday Pack  
 ❌ - Yelena Belova - Doomsday Pack  
 ❌ - Loki - Doomsday Pack  
