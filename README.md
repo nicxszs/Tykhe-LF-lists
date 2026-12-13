@@ -267,6 +267,12 @@ Thor - Promo - 2,1
 
 ### PHASE 6 SUE
 
+❌ - Doctor Doom (Victor Von Doom) -
+Doomsday Pack  
+❌ - Doctor Doom (Victor Von Doom) - Mural  
+❌ Doctor Doom (Victor Von Doom) - Shroud     
+❌ - Doctor Doom (Victor Von Doom) -
+Tapestry  
 ❌ - Invisible Woman (Sue Storm) - Battle of New York -  
 ❌ - Invisible Woman (Sue Storm) - Cartoon -  
 ❌ - Invisible Woman (Sue Storm) - Dead -  
@@ -280,6 +286,12 @@ Sue Storm - & Franklin - 1
 ❌ - Sue Storm - First Flight -  
 Sue Storm - Time - 1   
 Sue Storm - Ultrasound - 1   
+❌ - Thor - Doomsday Pack  
+❌ - Yelena Belova - Doomsday Pack  
+❌ - Loki - Doomsday Pack  
+❌ - Yelena Belova - Sauna   
+
+
 
 ### LOKI TV
 
