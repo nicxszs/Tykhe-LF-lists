@@ -267,6 +267,7 @@ Thor - Promo - 2,1
 
 ### PHASE 6 SUE
 
+Doctor Doom (Victor Von Doom) - Doomsday Arrives - 1  
 ❌ - Doctor Doom (Victor Von Doom) -
 Doomsday Pack  
 ❌ - Doctor Doom (Victor Von Doom) - Mural  
