@@ -265,7 +265,7 @@ Thor - Promo - 2,1
 ❌ - Thor - Shadow Realm  
 ❌ - Thor - Workout  
 
-### PHASE 6 SUE
+### PHASE 6 
 
 Doctor Doom (Victor Von Doom) - Doomsday Arrives - 1  
 ❌ - Doctor Doom (Victor Von Doom) -
@@ -335,8 +335,7 @@ Loki - Yell - 2
 
 ### WANDAVISION
 
-Scarlet Witch (Wanda Maximoff) - 2,1  
-Scarlet Witch (Wanda Maximoff) - Destiny - 3   
+Scarlet Witch (Wanda Maximoff) - 2,1    
 Scarlet Witch (Wanda Maximoff) - Halloween - 2   
 Scarlet Witch (Wanda Maximoff) - Rebirth - 3   
 ❌ - Wanda & Vision - Animated -  
@@ -344,7 +343,7 @@ Wanda & Vision - Happily Ever After - 4
 Wanda Maximoff - 1950's - 2,1   
 ❌ - Wanda Maximoff - 1960's    
 ❌ - Wanda Maximoff - 1980's     
-Wanda Maximoff - Case of the Mondays - 2   
+Wanda Maximoff - Case of the Mondays - 3,2     
 Wanda Maximoff - Contractions - 3   
 Wanda Maximoff - Glamor - 2   
 Wanda Maximoff - Grief -  1  
