@@ -102,7 +102,7 @@ Tony Stark - The Mechanic - 1
 Thor - Age of Ultron Pack - 1    
 Thor - Promo - 1  
 Scarlet Witch (Wanda Maximoff) - Heartless - 4,1   
-Scarlet Witch (Wanda Maximoff) - Battle of Sokovia - 4  
+Scarlet Witch (Wanda Maximoff) - Battle of Sokovia - 4,3,2  
 Scarlet Witch (Wanda Maximoff) - New Avenger - 3,1   
 Wanda Maximoff - Experimentation - 3  
 Wanda Maximoff - South Africa - 3,1   
@@ -127,7 +127,6 @@ Wanda Maximoff - South Korea - 1
 ❌ - Loki - Imprisoned -  
 ❌ - Loki - Promo -   
 ❌ - Thor - Asgard -  
-❌ - Thor - Battle of Sokovia -  
 ❌ - Thor - Party -  
 ❌ - Thor - Robe -  
 ❌ - Thor - Smooshed -  
