@@ -23,15 +23,18 @@ Loki - God of Mischief - 1
 Tony Stark - Flight Test - 1  
 Tony Stark - Thumbs Up - 1  
 Tony Stark - Workout - 1  
+Iron Man (Tony Stark) - Grounded - 1  
+Tony Stark - Stark Expo - 3  
+Tony Stark - Drink - 1  
 Thor - Battle of New York - 1  
 Thor - Shawarma - 1  
 Thor - Young - 1   
+Thor - Helicarrier - 1  
 
 ❌ - Iron Man (Tony Stark) - Avengers Pack  
 ❌ - Iron Man (Tony Stark) - Battle of New York  
 ❌ - Iron Man (Tony Stark) - Donut  
-❌ - Iron Man (Tony Stark) - Flight Failure  
-❌ - Iron Man (Tony Stark) - Grounded   
+❌ - Iron Man (Tony Stark) - Flight Failure    
 ❌ - Iron Man (Tony Stark) - Icing Problem  
 ❌ - Iron Man (Tony Stark) - Mark 1  
 ❌ - Iron Man (Tony Stark) - Mark 2  
@@ -56,8 +59,7 @@ Thor - Young - 1
 ❌ - Thor - Another! -  
 ❌ - Thor - Avengers Pack -  
 ❌ - Thor - Bifrost Breaker -  
-❌ - Thor - Coronation -  
-❌ - Thor - Helicarrier -  
+❌ - Thor - Coronation -    
 ❌ - Thor - New Mexico -  
 ❌ - Thor - Shirtless -  
 ❌ - Thor - Smooshed -  
@@ -65,8 +67,7 @@ Thor - Young - 1
 ❌ - Thor - Young -  
 ❌ - Tony Stark - Cave -  
 ❌ - Tony Stark - Cheeseburger -   
-❌ - Tony Stark - Drained -  
-❌ - Tony Stark - Drink -  
+❌ - Tony Stark - Drained -   
 ❌ - Tony Stark - Eyeroll -  
 ❌ - Tony Stark - Forge -  
 ❌ - Tony Stark - I Am Iron Man -  
@@ -77,8 +78,7 @@ Thor - Young - 1
 ❌ - Tony Stark - Repulsor -  
 ❌ - Tony Stark - Rescued -  
 ❌ - Tony Stark - Robe -  
-❌ - Tony Stark - Shawarma -  
-❌ - Tony Stark - Stark Expo -  
+❌ - Tony Stark - Shawarma -   
 ❌ - Tony Stark - Strawberry -  
 ❌ - Tony Stark - The Consultant -  
 ❌ - Tony Stark - Thumbs Up -  
@@ -96,11 +96,15 @@ Natasha Romanoff - Red Room - 2,1
 Natasha Romanoff - Triskelion Battle - 3,1  
 Natasha Romanoff - Undercover - 2    
 Iron Man (Tony Stark) - Freefall - 1  
-Iron Man (Tony Stark) - Mark 43 - 1  
+Iron Man (Tony Stark) - Mark 43 - 1   
+Iron Man (Tony Stark) - Age of Ultron Pack - 3   
 Tony Stark - New Year's Eve - 1  
 Tony Stark - The Mechanic - 1  
-Thor - Age of Ultron Pack - 1    
+Tony Stark - Rose Hill - 4  
+Tony Stark - White Christmas - 1  
+Thor - Age of Ultron Pack - 2     
 Thor - Promo - 1  
+Thor - Robe - 3  
 Scarlet Witch (Wanda Maximoff) - Heartless - 4,1   
 Scarlet Witch (Wanda Maximoff) - Battle of Sokovia - 4,3,2  
 Scarlet Witch (Wanda Maximoff) - New Avenger - 3,1   
@@ -113,8 +117,7 @@ Wanda Maximoff - South Korea - 1
 ❌ - Iron Man (JARVIS) - Bones Armor  
 ❌ - Iron Man (JARVIS) - Heartbreaker Armor  
 ❌ - Iron Man (JARVIS) - Igor Armor  
-❌ - Iron Man (JARVIS) - Striker Armor  
-❌ - Iron Man (Tony Stark) - Age of Ultron Pack  
+❌ - Iron Man (JARVIS) - Striker Armor   
 ❌ - Iron Man (Tony Stark) - Barrel of Monkeys  
 ❌ - Iron Man (Tony Stark) - Battle of Sokovia  
 ❌ - Iron Man (Tony Stark) - Fender Bender  
@@ -134,10 +137,8 @@ Wanda Maximoff - South Korea - 1
 ❌ - Tony Stark - Farm -  
 ❌ - Tony Stark - I Am Iron Man -  
 ❌ - Tony Stark - Jingle Bells -  
-❌ - Tony Stark - Mjolnir Lift -  
-❌ - Tony Stark - Rose Hill -   
-❌ - Tony Stark - Therapy -  
-❌ - Tony Stark - White Christmas -  
+❌ - Tony Stark - Mjolnir Lift -     
+❌ - Tony Stark - Therapy -   
 ❌ - Wanda Maximoff - Avengers Tower  
 
 ### PHASE 3
@@ -162,24 +163,37 @@ Scarlet Witch (Wanda Maximoff) - Escape - 1
 Wanda Maximoff - Funeral - 1    
 Iron Man (Tony Stark) - Mark 47 - 3    
 Iron Man (Tony Stark) - Titan - 3,2  
-Iron Man (Tony Stark) - Civil War - 2  
+Iron Man (Tony Stark) - Civil War - 2,1   
 Tony Stark - Football - 2  
 Iron Man (Tony Stark) - Hug - 1   
 Iron Man (Tony Stark) - Lost - 1  
 Loki - Odin's Goodbye - 2    
+Loki - Death - 2  
+Loki - Escape - 1  
+Loki - Promo - 4  
+Loki - Sakaar - 3  
 Tony Stark - B.A.R.F. - 1  
-Tony Stark - Football - 3         
-Tony Stark - Webbed - 1  
-Thor - New Eye - 3,1  
+Tony Stark - Football - 3,2          
+Tony Stark - Webbed - 1   
+Iron Man (Tony Stark) - Lost - 1  
+Iron Man (Tony Stark) - Dead - 2  
+Iron Man (Tony Stark) - Infinity War Pack - 2 
+Thor - New Eye - 4,2   
 Thor - Return to Asgard - 3   
-Thor - Infinity War Pack - 2,1   
+Thor - Infinity War Pack - 3    
 Thor - Smooshed - 2   
 Thor - Asgardians of the Galaxy - 1    
 Thor - Battle of Wakanda - 2     
 Thor - Gamer Rage - 1    
 Thor - Infinite Beers - 1      
-Thor - Lost - 1   
+Thor - Lost - 3   
 Thor - Return to Earth - 1  
+Thor - Bro - 2  
+Thor - Brooding - 2  
+Thor - Endgame Pack - 3,1  
+Thor - Gladiator - 3
+Thor - Odin's Goodbye - 2  
+
 
 ❌ - Black Widow (Natasha Romanoff) - Undercover  
 ❌ - Scarlet Witch (Wanda Maximoff) - Battle of Earth  
@@ -191,34 +205,22 @@ Thor - Return to Earth - 1
 ❌ - Wanda Maximoff - Funeral  
 ❌ - Iron Man (Tony Stark) - Airport Battle   
 ❌ - Iron Man (Tony Stark) - Bleeding Edge Armor  
-❌ - Iron Man (Tony Stark) - Civil War  
-❌ - Iron Man (Tony Stark) - Dead  
+❌ - Iron Man (Tony Stark) - Civil War    
 ❌ - Iron Man (Tony Stark) - Dead Stick  
-❌ - Iron Man (Tony Stark) - Endgame Pack  
-❌ - Iron Man (Tony Stark) - Infinity War Pack   
-❌ - Iron Man (Tony Stark) - Lightning Powered   
-❌ - Iron Man (Tony Stark) - Lost  
+❌ - Iron Man (Tony Stark) - Endgame Pack     
+❌ - Iron Man (Tony Stark) - Lightning Powered     
 ❌ - Iron Man (Tony Stark) - Mark 47  
 ❌ - Iron Man (Tony Stark) - Nano Gauntlet  
 ❌ - Iron Man (Tony Stark) - Quantum Suit  
 ❌ - Iron Man (Tony Stark) - Rocket Powered   
 ❌ - Iron Man (Tony Stark) - Siberia   
-❌ - Iron Man (Tony Stark) - Undead  
-❌ - Loki - Death -  
-❌ - Loki - Escape -  
-❌ - Loki - One Job -  
-❌ - Loki - Promo -  
+❌ - Iron Man (Tony Stark) - Undead      
+❌ - Loki - One Job -    
 ❌ - Loki - Return to Earth -  
-❌ - Loki - Sakaar -  
 ❌ - Loki - Statesman Ruins -  
-❌ - Thor - Battle of Earth -  
-❌ - Thor - Bro -  
-❌ - Thor - Brooding -  
-❌ - Thor - Endgame Pack -  
-❌ - Thor - Forge -  
-❌ - Thor - Gladiator -  
-❌ - Thor - God of Thunder -  
-❌ - Thor - Odin's Goodbye -    
+❌ - Thor - Battle of Earth -    
+❌ - Thor - Forge -    
+❌ - Thor - God of Thunder -     
 ❌ - Thor - Promo -  
 ❌ - Thor - Quantum Suit -  
 ❌ - Thor - Time Heist -   
@@ -250,8 +252,8 @@ Scarlet Witch (Wanda Maximoff) - Free - 2,1
 Scarlet Witch (Wanda Maximoff) - Disconnected - 1  
 Scarlet Witch (Wanda Maximoff) - Fractured Reality - 1      
 Scarlet Witch (Wanda Maximoff) - Snow - 1   
-Thor - The One - And Only - 2   
-Thor - Flicked Too Hard - 1   
+Thor - The One - And Only - 3,1     
+Thor - Flicked Too Hard - 2   
 Thor - Promo - 2,1  
 
 ❌ - Scarlet Witch (Wanda Maximoff) - Chase   
@@ -291,8 +293,6 @@ Sue Storm - Ultrasound - 2,1
 ❌ - Loki - Doomsday Pack  
 ❌ - Yelena Belova - Sauna   
 
-
-
 ### LOKI TV
 
 ❌ - Loki -  
@@ -304,7 +304,7 @@ Sue Storm - Ultrasound - 2,1
 ❌ - Loki - Decay -  
 ❌ - Loki - Drunk -  
 ❌ - Loki - End of the Multiverse -  
-❌ - Loki - For All Time. Always. -  
+Loki - For All Time. Always. - 1  
 ❌ - Loki - Future Past -  
 Loki - God of Stories - 1  
 ❌ - Loki - He Who Sits -  
@@ -313,7 +313,7 @@ Loki - God of Stories - 1
 ❌ - Loki - Lamentis Disguise -  
 ❌ - Loki - Naked and Afraid -  
 ❌ - Loki - Pie -  
-❌ - Loki - Pompeii -  
+Loki - Pompeii - 3  
 ❌ - Loki - Premiere -  
 ❌ - Loki - Promo -  
 ❌ - Loki - Pruned -  
@@ -324,7 +324,7 @@ Loki - God of Stories - 1
 ❌ - Loki - Slow Motion -  
 ❌ - Loki - Some Kind of God -  
 Loki - Sordid Salad - 1    
-Loki - Tick Tock - 1   
+Loki - Tick Tock - 2    
 ❌ - Loki - Time Prison -  
 ❌ - Loki - Time Slip -  
 ❌ - Loki - Time Theater -  
