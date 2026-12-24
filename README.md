@@ -299,7 +299,7 @@ Sue Storm - Ultrasound - 2,1
 ❌ - Loki - Ahh! -  
 ❌ - Loki - Bar -  
 ❌ - Loki - Citadel -  
-❌ - Loki - D.B. Cooper -  
+Loki - D.B. Cooper -  1  
 ❌ - Loki - Decay -  
 ❌ - Loki - Drunk -  
 ❌ - Loki - End of the Multiverse -  
