@@ -221,7 +221,7 @@ Thor - Odin's Goodbye - 2
 ❌ - Thor - Forge -    
 ❌ - Thor - God of Thunder -     
 ❌ - Thor - Promo -  
-❌ - Thor - Quantum Suit -  
+Thor - Quantum Suit - 1  
 ❌ - Thor - Time Heist -   
 ❌ - Tony Stark - Central Park -  
 ❌ - Tony Stark - Facepalm -    
@@ -253,14 +253,13 @@ Scarlet Witch (Wanda Maximoff) - Fractured Reality - 1
 Scarlet Witch (Wanda Maximoff) - Snow - 1   
 Thor - The One - And Only - 3,1     
 Thor - Flicked Too Hard - 2   
-Thor - Promo - 2,1  
-
+Thor - Promo - 3    
 ❌ - Scarlet Witch (Wanda Maximoff) - Chase   
 ❌ - Scarlet Witch (Wanda Maximoff) - Reasonable  
 ❌ - Scarlet Witch (Wanda Maximoff) - Regret  
-❌ - Thor - Battle of New Asgard  
+Thor - Battle of New Asgard - 1  
 ❌ - Thor - Face-Off  
-❌ - Thor - Indigarr  
+Thor - Indigarr - 1  
 ❌ - Thor - New Asgard  
 ❌ - Thor - Shadow Realm  
 ❌ - Thor - Workout  
@@ -274,21 +273,21 @@ Doomsday Pack
 ❌ Doctor Doom (Victor Von Doom) - Shroud     
 ❌ - Doctor Doom (Victor Von Doom) -
 Tapestry  
-Invisible Woman (Sue Storm) - Battle of New York -  4,2  
-Invisible Woman (Sue Storm) - Cartoon - 1    
-❌ - Invisible Woman (Sue Storm) - Dead -  
+Invisible Woman (Sue Storm) - Battle of New York -  4,2,1  
+Invisible Woman (Sue Storm) - Cartoon - 2,1    
+Invisible Woman (Sue Storm) - Dead - 2,1  
 ❌ - Invisible Woman (Sue Storm) - Doomsday Pack -  
 ❌ - Invisible Woman (Sue Storm) - Force Field -  
-❌ - Invisible Woman (Sue Storm) - Promo -  
-Invisible Woman (Sue Storm) - Spacesuit - 2  
-Invisible Woman (Sue Storm) - Time - 3,2,1  
+Invisible Woman (Sue Storm) - Promo - 3,1  
+Invisible Woman (Sue Storm) - Spacesuit - 3,1    
+Invisible Woman (Sue Storm) - Time - 4,3,2   
 Sue Storm - 4,2   
-Sue Storm - & Franklin - 1     
-Sue Storm - First Flight - 1   
-Sue Storm - Time - 1   
-Sue Storm - Ultrasound - 2,1   
-❌ - Thor - Doomsday Pack  
-❌ - Yelena Belova - Doomsday Pack  
+Sue Storm - & Franklin - 4,1     
+Sue Storm - First Flight - 3,2,1   
+Sue Storm - Time - 3,1   
+Sue Storm - Ultrasound - 3     
+Thor - Doomsday Pack - 1  
+Yelena Belova - Doomsday Pack - 2   
 ❌ - Loki - Doomsday Pack  
 ❌ - Yelena Belova - Sauna   
 
