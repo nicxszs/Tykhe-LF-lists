@@ -162,7 +162,6 @@ Iron Man (Tony Stark) - Mark 47 - 3
 Iron Man (Tony Stark) - Titan - 3,2  
 Iron Man (Tony Stark) - Civil War - 2,1   
 Tony Stark - Football - 2  
-Iron Man (Tony Stark) - Hug - 1   
 Iron Man (Tony Stark) - Lost - 1  
 Loki - Odin's Goodbye - 2    
 Loki - Death - 2  
@@ -177,8 +176,7 @@ Iron Man (Tony Stark) - Dead - 2,1
 Iron Man (Tony Stark) - Infinity War Pack - 2 
 Thor - New Eye - 4,2   
 Thor - Return to Asgard - 3   
-Thor - Infinity War Pack - 4      
-Thor - Smooshed - 2   
+Thor - Infinity War Pack - 4     
 Thor - Asgardians of the Galaxy - 1    
 Thor - Battle of Wakanda - 2     
 Thor - Gamer Rage - 1    
@@ -377,6 +375,3 @@ Human Torch (Johnny Storm) - Flame On! - 1
 The Thing (Ben Grimm) - Wedding - 2  
 ❌ - The Thing (Johnny Storm) -  
 ❌ - Victor Von Doom -  
-
-
-
